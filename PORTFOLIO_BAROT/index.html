@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Junalyn Barot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="logo">Junalyn Barot</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#bio">Bio Data</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#lab">Laboratory</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="navMobile">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#bio">Bio Data</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#lab">Laboratory</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-left">
+            <img src="image/My Profile.jpg" alt="Junalyn Barot">
+        </div>
+
+        <div class="hero-right">
+            <h1>
+                <span class="line">My <span class="underline"></span></span>
+                <span class="line">Portfolio <span class="underline long"></span></span>
+            </h1>
+
+            <p>
+                Welcome to my portfolio. I'm a BS Information Technology student at USTP. 
+                Here you can explore my bio data, skills, and laboratory activities.
+            </p>
+
+            <div class="hero-actions">
+                <button class="btn-explore" onclick="scrollToSection('bio')">
+                    Explore Now
+                </button>
+            </div>
+        </div>
+
+        <div class="page-indicator" id="pageIndicator">Page | 01</div>
+    </section>
+
+    <!-- Bio Data -->
+    <section class="section section-bio" id="bio">
+        <h2>Bio Data</h2>
+        <div class="content-box">
+            <p><strong>Name:</strong> Junalyn Barot</p>
+            <p><strong>Age:</strong> 19</p>
+            <p><strong>Course:</strong> BS Information Technology</p>
+            <p><strong>School:</strong> USTP</p>
+            <p><strong>Email:</strong> junalynbarotg@mail.com</p>
+        </div>
+        <div class="page-indicator section-indicator">Page | 02</div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-skills dark-section" id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Basic Programming</div>
+            <div class="skill">Problem Solving</div>
+        </div>
+        <div class="page-indicator section-indicator">Page | 03</div>
+    </section>
+
+    <!-- Laboratory Activities -->
+    <section class="section section-lab" id="lab">
+        <h2>Laboratory Activities</h2>
+        <div class="lab-grid">
+            <div class="lab-card">
+                <h3>Laboratory Activity 1</h3>
+                <p>Introduction to HTML and basic webpage structure.</p>
+            </div>
+            <div class="lab-card">
+                <h3>Laboratory Activity 2</h3>
+                <p>Designing webpages using CSS and layout techniques.</p>
+            </div>
+            <div class="lab-card">
+                <h3>Laboratory Activity 3</h3>
+                <p>Adding interactivity using JavaScript functions and events.</p>
+            </div>
+        </div>
+        <div class="page-indicator section-indicator">Page | 04</div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Junalyn Barot | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
